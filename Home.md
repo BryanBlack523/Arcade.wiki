@@ -1,4 +1,4 @@
-Sample of RPG made by following a cource.
+Sample of RPG made by following a course.
 
 # Description
 The game is a 3D with top-down view camera, following player. 
