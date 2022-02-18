@@ -16,8 +16,9 @@ There are 4 types of weapons:
 1. Sword
 2. Bow
 3. Fireball
-4. Melee
-With Melee one available by default and 3 others gaind by picking up one of the pickups near the spawn point.
+4. Melee (Default)
+
+Melee weapon is available by default and 3 others are gained by picking up one of the pickups near the spawn point.
 ![Weapon pick-ups](https://i.imgur.com/UvDYQ3g.png)
 Guard types differs by their weapons and color of clothes.
 ![Archer guard attacks Player](https://i.imgur.com/DO5dwgA.png)
